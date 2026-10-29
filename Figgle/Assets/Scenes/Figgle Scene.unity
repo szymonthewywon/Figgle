@@ -119,6 +119,56 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1 &122888701
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 122888703}
+  - component: {fileID: 122888702}
+  m_Layer: 0
+  m_Name: FiggleManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &122888702
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 122888701}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6eefa739c9e409848bbc5c3c3835c9fc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  figgles:
+  - {fileID: -812458972134817702, guid: 737d28a50cf368044bdb289775e3e2da, type: 3}
+  - {fileID: -1723782809963471100, guid: 5839c39ade24ce54291afb31dce52d21, type: 3}
+  - {fileID: 8193405500743366356, guid: a2f4d76beafa9224f91339c2837f49d2, type: 3}
+  - {fileID: -4896682926991604401, guid: 463cfc0911b71fc4abb3c987972165d1, type: 3}
+  - {fileID: 5069510103395099514, guid: 463fdb96c9348a745bccae6ece944c7c, type: 3}
+--- !u!4 &122888703
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 122888701}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 1013.4851, y: 115.18154, z: 4.14043}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &519420028
 GameObject:
   m_ObjectHideFlags: 0
@@ -2151,3 +2201,4 @@ SceneRoots:
   - {fileID: 821957255}
   - {fileID: 1070511017}
   - {fileID: 1092453136}
+  - {fileID: 122888703}
