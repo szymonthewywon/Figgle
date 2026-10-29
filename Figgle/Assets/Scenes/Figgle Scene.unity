@@ -154,6 +154,7 @@ MonoBehaviour:
   - {fileID: 8193405500743366356, guid: a2f4d76beafa9224f91339c2837f49d2, type: 3}
   - {fileID: -4896682926991604401, guid: 463cfc0911b71fc4abb3c987972165d1, type: 3}
   - {fileID: 5069510103395099514, guid: 463fdb96c9348a745bccae6ece944c7c, type: 3}
+  figglePic: {fileID: 1666616453}
 --- !u!4 &122888703
 Transform:
   m_ObjectHideFlags: 0
