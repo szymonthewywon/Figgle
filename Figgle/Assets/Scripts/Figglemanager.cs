@@ -1,6 +1,8 @@
 using NUnit.Framework;
 using System.Collections;
 using System.Collections.Generic;
+using System.Linq;
+using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -12,10 +14,12 @@ public class Figglemanager : MonoBehaviour
     public Image mouthPic;
 
     public GameObject textBox;
+    public TextMeshProUGUI textBoxText;
 
     [SerializeField] private float talkDelay = 0.1f;
-    public bool isTalking;
-    private bool isChangingMouth = true;
+    [SerializeField] private bool isTalking;
+    [SerializeField] private bool isInDialogue;
+    private bool canChangingMouth = true;
 
     enum Emotion
     {
@@ -36,6 +40,10 @@ public class Figglemanager : MonoBehaviour
         InitDialogue();
     }
 
+    private void Start()
+    {
+        TalkingSequence(introDialogue);
+    }
     void InitDialogue()
     {
         introDialogue.Add("EVIL LAUGHTER (MUAHAHAHAHA)", Emotion.Evil);
@@ -52,25 +60,49 @@ public class Figglemanager : MonoBehaviour
 
     IEnumerator NextMouth()
     {
-        isChangingMouth = false;
+        canChangingMouth = false;
         yield return new WaitForSeconds(talkDelay);
         mouthPic.sprite = mouths[Random.Range(0, mouths.Length)];
-        isChangingMouth = true;
-    }
-
-    private void ChangeEmotion(Emotion emotion)
-    {
-        mouthPic.sprite = mouths[(int)emotion];
+        canChangingMouth = true;
     }
 
     private void ToggleTextBox()
     {
+        textBox.SetActive(!textBox.activeSelf);
+    }
 
+
+    private void TalkingSequence(Dictionary<string, Emotion> dialogue)
+    {
+        isInDialogue = true;
+        int index = 0;
+        textBoxText.text = dialogue.Keys.ElementAt(index);
+        figglePic.sprite = figgles[(int)dialogue.Values.ElementAt(index)];
+        if (!textBox.activeSelf)
+        {
+            ToggleTextBox();
+        }
+        while (true){
+            if (Input.GetMouseButtonDown(0))
+            {
+                index++;
+                if (index < dialogue.Count)
+                {
+                    textBoxText.text = dialogue.Keys.ElementAt(index);
+                    figglePic.sprite = figgles[(int)dialogue.Values.ElementAt(index)];
+                }
+                else
+                {
+                    ToggleTextBox();
+                    isInDialogue = false;
+                }
+            }
+        }
     }
 
     private void Update()
     {
-        if (isChangingMouth && isTalking)
+        if (canChangingMouth && isTalking && isInDialogue)
         {
             StartCoroutine(NextMouth());
         }
