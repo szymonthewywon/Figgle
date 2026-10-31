@@ -1,101 +1,105 @@
-using NUnit.Framework;
 using System.Collections;
 using System.Collections.Generic;
-using System.Linq;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
 public class Figglemanager : MonoBehaviour
 {
+    [Header("Figgle")]
     public Sprite[] figgles;
     public Image figglePic;
+
+    [Header("Mouth")]
     public Sprite[] mouths;
     public Image mouthPic;
 
+    [Header("Dialogue UI")]
     public GameObject textBox;
     public TextMeshProUGUI textBoxText;
 
+    [Header("Settings")]
     [SerializeField] private float talkDelay = 0.1f;
-    [SerializeField] private bool isInDialogue;
+
+    private bool isInDialogue;
     private bool canChangingMouth = true;
 
+    private List<DialogueEntry> currentDialogue;
+    private int dialogueIndex;
 
-    // each enum corresponds to the value of the emotion in the array of sprites, so Idle = 0, Happy = 1, Sad = 2, Angry = 3, Evil = 4
+    public bool IsInDialogue => isInDialogue;
 
-    //DIALOGUE
-
-    Dictionary<string, Emotion> introDialogue = new Dictionary<string, Emotion>();
-
-    private void Awake()
+    public void StartDialogue(List<DialogueEntry> dialogue)
     {
-        InitDialogue();
+        if (isInDialogue || dialogue == null || dialogue.Count == 0)
+            return;
+
+        currentDialogue = dialogue;
+        dialogueIndex = 0;
+
+        isInDialogue = true;
+
+        textBox.SetActive(true);
+
+        DisplayDialogueLine();
     }
 
-
-    void InitDialogue()
+    private void DisplayDialogueLine()
     {
-        introDialogue.Add("EVIL LAUGHTER (MUAHAHAHAHA)", Emotion.Evil);
-        introDialogue.Add("oh shit did i say that out loud?", Emotion.Idle);
-        introDialogue.Add("whatever", Emotion.Idle);
-        introDialogue.Add("OKAY you know what to do", Emotion.Idle);
-        introDialogue.Add("...", Emotion.Idle);
-        introDialogue.Add("What are you standing around for? Were you born yesterday or something?", Emotion.Angry);
-        introDialogue.Add("ohhhhhh yeah you were lol i forgot i JUST homunculised you", Emotion.Happy);
-        introDialogue.Add("i should create a homunculus for explaining things to homunculi", Emotion.Idle);
-        introDialogue.Add("shit okay uhhhhhh i have this somethere", Emotion.Idle);
+        DialogueEntry entry = currentDialogue[dialogueIndex];
+
+        textBoxText.text = entry.text;
+        figglePic.sprite = figgles[(int)entry.emotion];
+        figglePic.transform.SetAsFirstSibling();
     }
 
+    private void NextDialogueLine()
+    {
+        dialogueIndex++;
 
-    IEnumerator NextMouth()
+        if (dialogueIndex < currentDialogue.Count)
+        {
+            DisplayDialogueLine();
+        }
+        else
+        {
+            EndDialogue();
+        }
+    }
+
+    private void EndDialogue()
+    {
+        isInDialogue = false;
+        currentDialogue = null;
+
+        textBox.SetActive(false);
+        figglePic.sprite = figgles[0]; // Reset to default figgle sprite
+    }
+
+    private IEnumerator NextMouth()
     {
         canChangingMouth = false;
+
         yield return new WaitForSeconds(talkDelay);
+
         mouthPic.sprite = mouths[Random.Range(0, mouths.Length)];
+
         canChangingMouth = true;
-    }
-
-    private void ToggleTextBox()
-    {
-        textBox.SetActive(!textBox.activeSelf);
-    }
-
-
-    private void TalkingSequence(Dictionary<string, Emotion> dialogue)
-    {
-        isInDialogue = true;
-        int index = 0;
-        textBoxText.text = dialogue.Keys.ElementAt(index);
-        figglePic.sprite = figgles[(int)dialogue.Values.ElementAt(index)];
-        if (!textBox.activeSelf)
-        {
-            ToggleTextBox();
-        }
-        while (true){
-            if (Input.GetMouseButtonDown(0))
-            {
-                index++;
-                if (index < dialogue.Count)
-                {
-                    textBoxText.text = dialogue.Keys.ElementAt(index);
-                    figglePic.sprite = figgles[(int)dialogue.Values.ElementAt(index)];
-                }
-                else
-                {
-                    ToggleTextBox();
-                    isInDialogue = false;
-                }
-            }
-        }
     }
 
     private void Update()
     {
+        if (!isInDialogue)
+            return;
+
+        if (Input.GetMouseButtonDown(0))
+        {
+            NextDialogueLine();
+        }
+
         if (canChangingMouth && isInDialogue)
         {
             StartCoroutine(NextMouth());
         }
     }
-    
-
 }
