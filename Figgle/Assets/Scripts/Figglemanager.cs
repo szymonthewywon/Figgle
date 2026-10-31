@@ -17,18 +17,10 @@ public class Figglemanager : MonoBehaviour
     public TextMeshProUGUI textBoxText;
 
     [SerializeField] private float talkDelay = 0.1f;
-    [SerializeField] private bool isTalking;
     [SerializeField] private bool isInDialogue;
     private bool canChangingMouth = true;
 
-    enum Emotion
-    {
-        Idle,
-        Happy,
-        Sad,
-        Angry,
-        Evil
-    }
+
     // each enum corresponds to the value of the emotion in the array of sprites, so Idle = 0, Happy = 1, Sad = 2, Angry = 3, Evil = 4
 
     //DIALOGUE
@@ -40,10 +32,7 @@ public class Figglemanager : MonoBehaviour
         InitDialogue();
     }
 
-    private void Start()
-    {
-        TalkingSequence(introDialogue);
-    }
+
     void InitDialogue()
     {
         introDialogue.Add("EVIL LAUGHTER (MUAHAHAHAHA)", Emotion.Evil);
@@ -102,7 +91,7 @@ public class Figglemanager : MonoBehaviour
 
     private void Update()
     {
-        if (canChangingMouth && isTalking && isInDialogue)
+        if (canChangingMouth && isInDialogue)
         {
             StartCoroutine(NextMouth());
         }
