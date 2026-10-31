@@ -5,6 +5,7 @@ public class AudioManager : MonoBehaviour
 {
     [SerializeField] AudioClip[] AudioClipList;
     [SerializeField] AudioSource SfxSource;
+    [SerializeField] AudioSource TalkSource;
     Dictionary<string, Clip> AudioClips = new Dictionary<string, Clip>();
     Clip selectedClip;
 
@@ -17,7 +18,8 @@ public class AudioManager : MonoBehaviour
         Yeah,
         Growl,
         Huh,
-        Zombie
+        Zombie,
+        Grunt
     }
 
     private void Awake()
@@ -35,6 +37,7 @@ public class AudioManager : MonoBehaviour
         AudioClips.Add("Growl", Clip.Growl);
         AudioClips.Add("Huh", Clip.Huh);
         AudioClips.Add("Zombie", Clip.Zombie);
+        AudioClips.Add("Grunt", Clip.Grunt);
     }
 
     public AudioClip GetClip(string key)
@@ -49,11 +52,16 @@ public class AudioManager : MonoBehaviour
         SfxSource.Play();
     }
 
+    public void FiggleTalk()
+    {
+        TalkSource.Play();
+    }
+
     public void Update()
     {
         if (Input.GetKeyDown("f"))
         {
-            PlayClip("Huh");
+            FiggleTalk();
         }
     }
 
