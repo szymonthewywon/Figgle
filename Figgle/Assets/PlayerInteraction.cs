@@ -1,0 +1,128 @@
+using UnityEngine;
+using UnityEngine.UI;
+
+public class PlayerInteraction : MonoBehaviour
+{
+    public enum InteractionType
+    {
+        Talk,
+        Inspect,
+        PickUp,
+        Die,
+        Explode,
+        ItchHead
+
+
+    }
+
+    [Header("UI")]
+    [SerializeField] private GameObject dropdown;
+
+    [Header("Interaction")]
+    [SerializeField] private InteractionType selectedInteraction;
+    [SerializeField] private GameObject player;
+
+    private bool dropdownOpen;
+
+    private DialogueStarter currentDialogueStarter;
+
+    private void Start()
+    {
+        dropdown.SetActive(false);
+    }
+
+    public void ToggleInteraction()
+    {
+        // Don't allow interactions during dialogue.
+        if (currentDialogueStarter != null &&
+            currentDialogueStarter.IsInDialogue)
+        {
+            return;
+        }
+
+        // Open dropdown.
+        if (!dropdownOpen)
+        {
+            dropdown.SetActive(true);
+            dropdownOpen = true;
+        }
+        else
+        {
+            // Execute selected interaction.
+            ExecuteInteraction();
+
+            dropdown.SetActive(false);
+            dropdownOpen = false;
+        }
+    }
+
+    public void SelectInteraction(int index)
+    {
+        selectedInteraction = (InteractionType)index;
+    }
+
+    private void ExecuteInteraction()
+    {
+        switch (selectedInteraction)
+        {
+            case InteractionType.Talk:
+                if (currentDialogueStarter != null)
+                {
+                    currentDialogueStarter.StartDialogue();
+                }
+                break;
+
+            case InteractionType.Inspect:
+                Inspect();
+                break;
+
+            case InteractionType.PickUp:
+                PickUp();
+                break;
+            case InteractionType.Die:
+                Debug.Log("Die");
+                break;
+            case InteractionType.Explode:
+                Debug.Log("Explode");
+                break;
+            case InteractionType.ItchHead:
+                Debug.Log("Itch Head");
+                break;
+        }
+    }
+
+    private void Inspect()
+    {
+        Debug.Log("Inspecting");
+    }
+
+    private void PickUp()
+    {
+        Debug.Log("Picking up");
+    }
+
+    private void Die()
+    {
+
+    }
+
+    private void OnTriggerEnter2D(Collider2D other)
+    {
+        DialogueStarter starter = other.GetComponent<DialogueStarter>();
+
+        if (starter != null)
+        {
+            currentDialogueStarter = starter;
+        }
+    }
+
+    private void OnTriggerExit2D(Collider2D other)
+    {
+        DialogueStarter starter = other.GetComponent<DialogueStarter>();
+
+        if (starter != null && currentDialogueStarter == starter)
+        {
+            currentDialogueStarter = null;
+        }
+    }
+}

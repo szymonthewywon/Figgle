@@ -7,6 +7,7 @@ public class DialogueEntry
 {
     [TextArea(2, 5)]
     public string text;
+
     public Emotion emotion;
 }
 
@@ -18,19 +19,29 @@ public class DialogueStarter : MonoBehaviour
     [Header("References")]
     [SerializeField] private Figglemanager figglemanager;
 
-    private bool playerInRange;
+    [Header("Settings")]
+    [SerializeField] private bool repeatable;
 
-    private void Update()
+    private bool playerInRange;
+    private bool hasTalked;
+
+    public bool IsInDialogue =>
+        figglemanager != null && figglemanager.IsInDialogue;
+
+    public void StartDialogue()
     {
         if (!playerInRange)
             return;
+
         if (figglemanager == null || figglemanager.IsInDialogue)
             return;
-        
-        if (Input.GetKeyDown(KeyCode.E))
-        {
-            figglemanager.StartDialogue(dialogue);
-        }
+
+        if (!repeatable && hasTalked)
+            return;
+
+        figglemanager.StartDialogue(dialogue);
+
+        hasTalked = true;
     }
 
     private void OnTriggerEnter2D(Collider2D other)

@@ -50,6 +50,7 @@ public class Figglemanager : MonoBehaviour
 
         textBoxText.text = entry.text;
         figglePic.sprite = figgles[(int)entry.emotion];
+
         figglePic.transform.SetAsFirstSibling();
     }
 
@@ -73,7 +74,7 @@ public class Figglemanager : MonoBehaviour
         currentDialogue = null;
 
         textBox.SetActive(false);
-        figglePic.sprite = figgles[0]; // Reset to default figgle sprite
+        figglePic.sprite = figgles[0];
     }
 
     private IEnumerator NextMouth()
