@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class Door1 : MonoBehaviour
+public class Door : MonoBehaviour
 {
     public bool open;
     public Collider2D coll;

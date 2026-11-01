@@ -503,8 +503,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   open: 0
-  coll: {fileID: 0}
-  sprite: {fileID: 0}
+  coll: {fileID: 151933341}
+  sprite: {fileID: 151933340}
 --- !u!4 &151933343
 Transform:
   m_ObjectHideFlags: 0
@@ -548,9 +548,12 @@ MonoBehaviour:
   m_GameObject: {fileID: 164935506}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3ad7c49b0cde5a04da09f32c0811d43a, type: 3}
+  m_Script: {fileID: 11500000, guid: b2d4f05587a144345a343076eeadc2ac, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  open: 0
+  coll: {fileID: 164935509}
+  sprite: {fileID: 164935508}
 --- !u!212 &164935508
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -1850,9 +1853,12 @@ MonoBehaviour:
   m_GameObject: {fileID: 711939808}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e08f081d7a759dc43b73dbdb3869a2a2, type: 3}
+  m_Script: {fileID: 11500000, guid: b2d4f05587a144345a343076eeadc2ac, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  open: 0
+  coll: {fileID: 711939811}
+  sprite: {fileID: 711939810}
 --- !u!212 &711939810
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -2716,9 +2722,12 @@ MonoBehaviour:
   m_GameObject: {fileID: 1077564314}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9bd09ccdeef316d45b7e657056d48e3b, type: 3}
+  m_Script: {fileID: 11500000, guid: b2d4f05587a144345a343076eeadc2ac, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  open: 0
+  coll: {fileID: 1077564317}
+  sprite: {fileID: 1077564316}
 --- !u!212 &1077564316
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -3747,6 +3756,54 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1666616451}
   m_CullTransparentMesh: 1
+--- !u!1 &1692856593
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1692856595}
+  - component: {fileID: 1692856594}
+  m_Layer: 0
+  m_Name: DoorManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1692856594
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1692856593}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e2b3ff14b71a1254cb459a0947588890, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Door1: {fileID: 151933342}
+  Door2: {fileID: 1077564315}
+  Door3: {fileID: 164935507}
+  GrandDoor: {fileID: 711939809}
+--- !u!4 &1692856595
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1692856593}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -13.498885, y: -12.254182, z: 0.107156165}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1695083831
 GameObject:
   m_ObjectHideFlags: 0
@@ -5653,3 +5710,4 @@ SceneRoots:
   - {fileID: 1077564318}
   - {fileID: 164935510}
   - {fileID: 711939812}
+  - {fileID: 1692856595}
