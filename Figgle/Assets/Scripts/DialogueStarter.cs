@@ -23,7 +23,7 @@ public class DialogueStarter : MonoBehaviour
     [SerializeField] private bool repeatable;
 
     private bool playerInRange;
-    private bool hasTalked;
+    public bool hasTalked;
 
     public bool IsInDialogue =>
         figglemanager != null && figglemanager.IsInDialogue;

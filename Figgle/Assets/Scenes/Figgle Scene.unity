@@ -656,6 +656,7 @@ MonoBehaviour:
     emotion: 4
   figglemanager: {fileID: 122888702}
   repeatable: 0
+  hasTalked: 0
 --- !u!212 &494137824
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -2865,6 +2866,21 @@ MonoBehaviour:
     - m_Text: Itch Head
       m_Image: {fileID: 0}
       m_Color: {r: 1, g: 1, b: 1, a: 1}
+    - m_Text: Call Security
+      m_Image: {fileID: 0}
+      m_Color: {r: 1, g: 1, b: 1, a: 1}
+    - m_Text: Dance
+      m_Image: {fileID: 0}
+      m_Color: {r: 1, g: 1, b: 1, a: 1}
+    - m_Text: Eat
+      m_Image: {fileID: 0}
+      m_Color: {r: 1, g: 1, b: 1, a: 1}
+    - m_Text: Place
+      m_Image: {fileID: 0}
+      m_Color: {r: 1, g: 1, b: 1, a: 1}
+    - m_Text: Press
+      m_Image: {fileID: 0}
+      m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_OnValueChanged:
     m_PersistentCalls:
       m_Calls:
@@ -3125,6 +3141,9 @@ MonoBehaviour:
   dropdown: {fileID: 1433134374}
   selectedInteraction: 0
   player: {fileID: 1577077831}
+  securityPrefab: {fileID: 7187429767454910964, guid: 55a8817edac090e4db9a9066cd4a4695, type: 3}
+  explosion: {fileID: 6257815961501433638, guid: 562e1a6328a58a54387299cba0724bb5, type: 3}
+  button: {fileID: 1984913891131914500, guid: c314b5052ac21e049b1c5196a8890deb, type: 3}
 --- !u!1 &1666616451
 GameObject:
   m_ObjectHideFlags: 0
@@ -4243,7 +4262,7 @@ TilemapRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  - {fileID: 2100000, guid: 9186a50c5180a4d4b8b980f38ec0c083, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -4878,8 +4897,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 24.9, y: 5.4219055}
+  m_SizeDelta: {x: -38.9389, y: -10.8438}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2062238262
 MonoBehaviour:
@@ -4901,7 +4920,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: START
+  m_text: AWESOME STUFF BUTTON
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 10102caa9d48d0144a6c6f939510d72e, type: 2}
   m_sharedMaterial: {fileID: 2745735792990727859, guid: 10102caa9d48d0144a6c6f939510d72e, type: 2}
@@ -4928,11 +4947,11 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 24
+  m_fontSize: 14.1
   m_fontSizeBase: 24
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 1
   m_fontSizeMax: 72
   m_fontStyle: 1
   m_HorizontalAlignment: 2
@@ -4966,7 +4985,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_margin: {x: -16.265747, y: 32.53131, z: 31.052979, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -5275,6 +5294,128 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b4d19b440925133419895b0c03562273, type: 3}
+--- !u!1001 &5470958168486257675
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2099299205445118400, guid: 95410f9c430a5cc449bfc8f9a8a59444, type: 3}
+      propertyPath: figglemanager
+      value: 
+      objectReference: {fileID: 122888702}
+    - target: {fileID: 5401763015822021184, guid: 95410f9c430a5cc449bfc8f9a8a59444, type: 3}
+      propertyPath: m_Name
+      value: DANCEFLOOR
+      objectReference: {fileID: 0}
+    - target: {fileID: 8706329911171415680, guid: 95410f9c430a5cc449bfc8f9a8a59444, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -32.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 8706329911171415680, guid: 95410f9c430a5cc449bfc8f9a8a59444, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 8706329911171415680, guid: 95410f9c430a5cc449bfc8f9a8a59444, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8706329911171415680, guid: 95410f9c430a5cc449bfc8f9a8a59444, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8706329911171415680, guid: 95410f9c430a5cc449bfc8f9a8a59444, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8706329911171415680, guid: 95410f9c430a5cc449bfc8f9a8a59444, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8706329911171415680, guid: 95410f9c430a5cc449bfc8f9a8a59444, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8706329911171415680, guid: 95410f9c430a5cc449bfc8f9a8a59444, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8706329911171415680, guid: 95410f9c430a5cc449bfc8f9a8a59444, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8706329911171415680, guid: 95410f9c430a5cc449bfc8f9a8a59444, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 95410f9c430a5cc449bfc8f9a8a59444, type: 3}
+--- !u!1001 &6800021439391976715
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1085981700836306406, guid: 2fe5ca22eb5c48f43b2434fdd9963d98, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -20.026398
+      objectReference: {fileID: 0}
+    - target: {fileID: 1085981700836306406, guid: 2fe5ca22eb5c48f43b2434fdd9963d98, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 2.3869538
+      objectReference: {fileID: 0}
+    - target: {fileID: 1085981700836306406, guid: 2fe5ca22eb5c48f43b2434fdd9963d98, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.12694913
+      objectReference: {fileID: 0}
+    - target: {fileID: 1085981700836306406, guid: 2fe5ca22eb5c48f43b2434fdd9963d98, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1085981700836306406, guid: 2fe5ca22eb5c48f43b2434fdd9963d98, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1085981700836306406, guid: 2fe5ca22eb5c48f43b2434fdd9963d98, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1085981700836306406, guid: 2fe5ca22eb5c48f43b2434fdd9963d98, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1085981700836306406, guid: 2fe5ca22eb5c48f43b2434fdd9963d98, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1085981700836306406, guid: 2fe5ca22eb5c48f43b2434fdd9963d98, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1085981700836306406, guid: 2fe5ca22eb5c48f43b2434fdd9963d98, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1622160493694383609, guid: 2fe5ca22eb5c48f43b2434fdd9963d98, type: 3}
+      propertyPath: figglemanager
+      value: 
+      objectReference: {fileID: 122888702}
+    - target: {fileID: 1980858468233185294, guid: 2fe5ca22eb5c48f43b2434fdd9963d98, type: 3}
+      propertyPath: m_Name
+      value: DANCEFLOORDIALOGUETRIGGER
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2fe5ca22eb5c48f43b2434fdd9963d98, type: 3}
 --- !u!1001 &7784746265158293540
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5408,3 +5549,5 @@ SceneRoots:
   - {fileID: 8840567852438413858}
   - {fileID: 3099689228043093099}
   - {fileID: 1057273720894313228}
+  - {fileID: 5470958168486257675}
+  - {fileID: 6800021439391976715}
