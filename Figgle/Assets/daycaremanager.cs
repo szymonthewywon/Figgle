@@ -1,4 +1,5 @@
 using System;
+using System.Collections;
 using UnityEngine;
 
 public class daycaremanager : MonoBehaviour
@@ -13,15 +14,27 @@ public class daycaremanager : MonoBehaviour
 
     private void Update()
     {
-        /*if (!done && isInRoom && )
+        TryDaycareExplosion();
+    }
+
+    public void TryDaycareExplosion() 
+    {
+        if (!done && isInRoom)
         {
             done = true;
-            explosion.SetActive(true );
-            dynamite.SetActive( false );
+            explosion.SetActive(true);
+            dynamite.SetActive(false);
 
-            yield return new WaitForSeconds( 3.0f );
+            littlefigglemanager.killLittleFiggle();
 
+            DisableExplosion();
+        }
+    }
 
-        }*/
+    IEnumerator DisableExplosion()
+    {
+        yield return new WaitForSeconds(3.0f);
+
+        explosion.SetActive(false);
     }
 }
