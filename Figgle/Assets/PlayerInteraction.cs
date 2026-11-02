@@ -3,6 +3,7 @@ using UnityEngine.UI;
 
 public class PlayerInteraction : MonoBehaviour
 {
+    public Animator animator;
     public enum InteractionType
     {
         Talk,
@@ -101,6 +102,7 @@ public class PlayerInteraction : MonoBehaviour
             case InteractionType.Dance:
                 if (currentDialogueStarter != null && currentDialogueStarter.gameObject.tag == "Dance")
                 {
+                    animator.SetBool("isdancing", true);
                     currentDialogueStarter.StartDialogue();
                     Instantiate(securityPrefab, transform.position + new Vector3(0, 30, 0), Quaternion.identity);
                 }
