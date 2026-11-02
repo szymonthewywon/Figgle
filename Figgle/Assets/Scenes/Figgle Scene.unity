@@ -576,6 +576,63 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 321288184}
   m_CullTransparentMesh: 1
+--- !u!1001 &443512036
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2266520864584093360, guid: f9cbc19ef89c2824493797d067ff4492, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 5.470894
+      objectReference: {fileID: 0}
+    - target: {fileID: 2266520864584093360, guid: f9cbc19ef89c2824493797d067ff4492, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -30.882452
+      objectReference: {fileID: 0}
+    - target: {fileID: 2266520864584093360, guid: f9cbc19ef89c2824493797d067ff4492, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.107530385
+      objectReference: {fileID: 0}
+    - target: {fileID: 2266520864584093360, guid: f9cbc19ef89c2824493797d067ff4492, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2266520864584093360, guid: f9cbc19ef89c2824493797d067ff4492, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2266520864584093360, guid: f9cbc19ef89c2824493797d067ff4492, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2266520864584093360, guid: f9cbc19ef89c2824493797d067ff4492, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2266520864584093360, guid: f9cbc19ef89c2824493797d067ff4492, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2266520864584093360, guid: f9cbc19ef89c2824493797d067ff4492, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2266520864584093360, guid: f9cbc19ef89c2824493797d067ff4492, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5519840245661864121, guid: f9cbc19ef89c2824493797d067ff4492, type: 3}
+      propertyPath: m_Name
+      value: Daycare Variant 1
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f9cbc19ef89c2824493797d067ff4492, type: 3}
 --- !u!1 &494137821
 GameObject:
   m_ObjectHideFlags: 0
@@ -4922,8 +4979,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: AWESOME STUFF BUTTON
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 10102caa9d48d0144a6c6f939510d72e, type: 2}
-  m_sharedMaterial: {fileID: 2745735792990727859, guid: 10102caa9d48d0144a6c6f939510d72e, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -4947,7 +5004,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 14.1
+  m_fontSize: 18.85
   m_fontSizeBase: 24
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -5551,3 +5608,4 @@ SceneRoots:
   - {fileID: 1057273720894313228}
   - {fileID: 5470958168486257675}
   - {fileID: 6800021439391976715}
+  - {fileID: 443512036}
