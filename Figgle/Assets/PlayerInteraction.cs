@@ -11,7 +11,11 @@ public class PlayerInteraction : MonoBehaviour
         Die,
         Explode,
         ItchHead,
-        CallSecurity
+        CallSecurity,
+        Dance,
+        Eat,
+        Place,
+        Press
 
 
     }
@@ -24,6 +28,7 @@ public class PlayerInteraction : MonoBehaviour
     [SerializeField] private GameObject player;
     [SerializeField] private GameObject securityPrefab;
     [SerializeField] private GameObject explosion;
+    [SerializeField] private GameObject button;
     private bool dropdownOpen;
 
     private DialogueStarter currentDialogueStarter;
@@ -68,7 +73,7 @@ public class PlayerInteraction : MonoBehaviour
         switch (selectedInteraction)
         {
             case InteractionType.Talk:
-                if (currentDialogueStarter != null)
+                if (currentDialogueStarter != null && currentDialogueStarter.gameObject.tag != "Dance")
                 {
                     currentDialogueStarter.StartDialogue();
                 }
@@ -82,16 +87,41 @@ public class PlayerInteraction : MonoBehaviour
                 PickUp();
                 break;
             case InteractionType.Die:
-                Debug.Log("Die");
+                Die();
                 break;
             case InteractionType.Explode:
-                Debug.Log("Explode");
+                Die();
                 break;
             case InteractionType.ItchHead:
-                Debug.Log("Itch Head");
+                Die();
                 break;
             case InteractionType.CallSecurity:
                 Instantiate(securityPrefab, transform.position + new Vector3(0, 30,0), Quaternion.identity);
+                break;
+            case InteractionType.Dance:
+                if (currentDialogueStarter != null && currentDialogueStarter.gameObject.tag == "Dance")
+                {
+                    currentDialogueStarter.StartDialogue();
+                    Instantiate(securityPrefab, transform.position + new Vector3(0, 30, 0), Quaternion.identity);
+                }
+                break;
+            case InteractionType.Eat:
+                if (currentDialogueStarter.gameObject.tag == "Dance")
+                {
+                    currentDialogueStarter.gameObject.SetActive(false); 
+                    Instantiate(button, transform.position, Quaternion.identity);
+                }
+                
+                break;
+            case InteractionType.Place:
+                Debug.Log("Placing");
+                break;
+            case InteractionType.Press:
+                if (currentDialogueStarter.gameObject.tag == "Button")
+                {
+                    currentDialogueStarter.gameObject.SetActive(false);
+
+                }
                 break;
         }
     }
