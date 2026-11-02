@@ -10,7 +10,8 @@ public class PlayerInteraction : MonoBehaviour
         PickUp,
         Die,
         Explode,
-        ItchHead
+        ItchHead,
+        CallSecurity
 
 
     }
@@ -21,7 +22,8 @@ public class PlayerInteraction : MonoBehaviour
     [Header("Interaction")]
     [SerializeField] private InteractionType selectedInteraction;
     [SerializeField] private GameObject player;
-
+    [SerializeField] private GameObject securityPrefab;
+    [SerializeField] private GameObject explosion;
     private bool dropdownOpen;
 
     private DialogueStarter currentDialogueStarter;
@@ -88,6 +90,9 @@ public class PlayerInteraction : MonoBehaviour
             case InteractionType.ItchHead:
                 Debug.Log("Itch Head");
                 break;
+            case InteractionType.CallSecurity:
+                Instantiate(securityPrefab, transform.position + new Vector3(0, 30,0), Quaternion.identity);
+                break;
         }
     }
 
@@ -103,7 +108,7 @@ public class PlayerInteraction : MonoBehaviour
 
     private void Die()
     {
-
+        Instantiate(explosion, transform.position, Quaternion.identity);
     }
 
     private void OnTriggerEnter2D(Collider2D other)
