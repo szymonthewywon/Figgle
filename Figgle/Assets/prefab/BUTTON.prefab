@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 8964916144692060426}
   - component: {fileID: 63969130724586836}
   - component: {fileID: 6020075623723671848}
+  - component: {fileID: 4321766946494526045}
   m_Layer: 0
   m_Name: BUTTON
   m_TagString: Untagged
@@ -124,3 +125,47 @@ CircleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
   m_Radius: 0.5
+--- !u!114 &4321766946494526045
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1984913891131914500}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f718cafda86c8c41bb990ee965df70a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  dialogue:
+  - text: YAY YOU GOT THE FIRST BUTTON YAYAYAYAYAYYYYYYY
+    emotion: 1
+  - text: WE ARE ONE STEP CLOSER TO BRINGING ETERNAL HOMELESSNESS TO THE WORLD
+    emotion: 4
+  - text: 'oops uh i mean uhh
+
+'
+    emotion: 0
+  - text: 'We are one step closer to avenging santa!!!!!!!!!
+
+'
+    emotion: 1
+  - text: 'okay next thing you gotta do is take care of my son he goes to school
+      here
+
+'
+    emotion: 0
+  - text: 'i think??? hes somewhere nearby idk tho
+
+'
+    emotion: 0
+  - text: 'ive not seen him in days lol '
+    emotion: 1
+  - text: 'i didnt know i had to pick him up from daycare i thought they took care
+      of that '
+    emotion: 2
+  - text: HINT!!!!!!!!!!!!!! I HATE MY SON!!!!!!!!!!
+    emotion: 3
+  figglemanager: {fileID: 0}
+  repeatable: 0
+  hasTalked: 0
