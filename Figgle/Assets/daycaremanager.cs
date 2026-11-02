@@ -7,6 +7,7 @@ public class daycaremanager : MonoBehaviour
     public littlefigglemanager littlefigglemanager;
     public GameObject explosion;
     public GameObject dynamite;
+    public plunger plunger;
 
     private bool done;
     public bool isInRoom;
@@ -19,7 +20,7 @@ public class daycaremanager : MonoBehaviour
 
     public void TryDaycareExplosion() 
     {
-        if (!done && isInRoom)
+        if (!done && isInRoom && plunger.entered)
         {
             done = true;
             explosion.SetActive(true);
@@ -27,14 +28,15 @@ public class daycaremanager : MonoBehaviour
 
             littlefigglemanager.killLittleFiggle();
 
-            DisableExplosion();
+            StartCoroutine(DisableExplosion());
         }
     }
 
     IEnumerator DisableExplosion()
     {
-        yield return new WaitForSeconds(3.0f);
-
+        Debug.Log("called");
+        yield return new WaitForSeconds(1.0f);
+        Debug.Log("called2");
         explosion.SetActive(false);
     }
 }
