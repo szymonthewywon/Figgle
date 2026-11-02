@@ -4,7 +4,7 @@ public class FiggleMove : MonoBehaviour
 {
     Rigidbody2D _rb;
     private Vector2 _moveInput;
-    [SerializeField]private float _moveSpeed;
+    [SerializeField]public float _moveSpeed;
 
     void Start()
     {

@@ -19,6 +19,7 @@ public class DialogueStarter : MonoBehaviour
     [Header("References")]
     [SerializeField] private Figglemanager figglemanager;
 
+
     [Header("Settings")]
     [SerializeField] private bool repeatable;
 
@@ -28,6 +29,10 @@ public class DialogueStarter : MonoBehaviour
     public bool IsInDialogue =>
         figglemanager != null && figglemanager.IsInDialogue;
 
+    private void Start()
+    {
+        figglemanager = FindAnyObjectByType<Figglemanager>();
+    }
     public void StartDialogue()
     {
         if (!playerInRange)

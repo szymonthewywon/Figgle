@@ -10,6 +10,8 @@ public class Figglemanager : MonoBehaviour
     public Sprite[] figgles;
     public Image figglePic;
 
+    public FiggleMove figgleMove;
+
     [Header("Mouth")]
     public Sprite[] mouths;
     public Image mouthPic;
@@ -33,7 +35,7 @@ public class Figglemanager : MonoBehaviour
     {
         if (isInDialogue || dialogue == null || dialogue.Count == 0)
             return;
-
+        figgleMove._moveSpeed = 0f;
         currentDialogue = dialogue;
         dialogueIndex = 0;
 
@@ -75,6 +77,7 @@ public class Figglemanager : MonoBehaviour
 
         textBox.SetActive(false);
         figglePic.sprite = figgles[0];
+        figgleMove._moveSpeed = 5f;
     }
 
     private IEnumerator NextMouth()
@@ -93,6 +96,7 @@ public class Figglemanager : MonoBehaviour
         if (!isInDialogue)
             return;
 
+        
         if (Input.GetMouseButtonDown(0))
         {
             NextDialogueLine();

@@ -33,9 +33,14 @@ public class PlayerInteraction : MonoBehaviour
     private bool dropdownOpen;
 
     private DialogueStarter currentDialogueStarter;
+    private Figglemanager figglemanager;
+    private ANNOYINGBUTTONANDDOORMANAGER doorManager;
 
     private void Start()
     {
+        
+        figglemanager = FindAnyObjectByType<Figglemanager>();
+        doorManager = FindAnyObjectByType<ANNOYINGBUTTONANDDOORMANAGER>();
         dropdown.SetActive(false);
     }
 
@@ -121,6 +126,8 @@ public class PlayerInteraction : MonoBehaviour
             case InteractionType.Press:
                 if (currentDialogueStarter.gameObject.tag == "Button")
                 {
+                    currentDialogueStarter.StartDialogue();
+                    doorManager.ButtonPressed();
                     currentDialogueStarter.gameObject.SetActive(false);
 
                 }

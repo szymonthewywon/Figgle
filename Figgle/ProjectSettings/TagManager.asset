@@ -5,6 +5,7 @@ TagManager:
   serializedVersion: 3
   tags:
   - Dance
+  - Button
   layers:
   - Default
   - TransparentFX
