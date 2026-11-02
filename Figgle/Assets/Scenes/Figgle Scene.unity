@@ -2965,7 +2965,7 @@ Rigidbody2D:
     serializedVersion: 2
     m_Bits: 0
   m_Interpolate: 0
-  m_SleepingMode: 1
+  m_SleepingMode: 0
   m_CollisionDetection: 1
   m_Constraints: 4
 --- !u!58 &1577077833
@@ -3125,6 +3125,8 @@ MonoBehaviour:
   dropdown: {fileID: 1433134374}
   selectedInteraction: 0
   player: {fileID: 1577077831}
+  securityPrefab: {fileID: 0}
+  explosion: {fileID: 0}
 --- !u!1 &1666616451
 GameObject:
   m_ObjectHideFlags: 0
@@ -5169,6 +5171,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1683804709066930070, guid: 7f66a29801d10fe41b7554d827c9e604, type: 3}
+      propertyPath: open
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3147890703014534295, guid: 7f66a29801d10fe41b7554d827c9e604, type: 3}
       propertyPath: m_LocalPosition.x
       value: -18.58
@@ -5218,6 +5224,63 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 7f66a29801d10fe41b7554d827c9e604, type: 3}
+--- !u!1001 &2116932788589881766
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2266520864584093360, guid: f9cbc19ef89c2824493797d067ff4492, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -31.252972
+      objectReference: {fileID: 0}
+    - target: {fileID: 2266520864584093360, guid: f9cbc19ef89c2824493797d067ff4492, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 6.692663
+      objectReference: {fileID: 0}
+    - target: {fileID: 2266520864584093360, guid: f9cbc19ef89c2824493797d067ff4492, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.107530385
+      objectReference: {fileID: 0}
+    - target: {fileID: 2266520864584093360, guid: f9cbc19ef89c2824493797d067ff4492, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2266520864584093360, guid: f9cbc19ef89c2824493797d067ff4492, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2266520864584093360, guid: f9cbc19ef89c2824493797d067ff4492, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2266520864584093360, guid: f9cbc19ef89c2824493797d067ff4492, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2266520864584093360, guid: f9cbc19ef89c2824493797d067ff4492, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2266520864584093360, guid: f9cbc19ef89c2824493797d067ff4492, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2266520864584093360, guid: f9cbc19ef89c2824493797d067ff4492, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5519840245661864121, guid: f9cbc19ef89c2824493797d067ff4492, type: 3}
+      propertyPath: m_Name
+      value: Daycare
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f9cbc19ef89c2824493797d067ff4492, type: 3}
 --- !u!1001 &3099689228043093099
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5408,3 +5471,4 @@ SceneRoots:
   - {fileID: 8840567852438413858}
   - {fileID: 3099689228043093099}
   - {fileID: 1057273720894313228}
+  - {fileID: 2116932788589881766}

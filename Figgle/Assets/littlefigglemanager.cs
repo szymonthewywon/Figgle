@@ -3,14 +3,16 @@ using UnityEngine;
 public class littlefigglemanager : MonoBehaviour
 {
     public Sprite deadLittleFiggle;
-    private Sprite originalsprite;
+
+    private SpriteRenderer spriteRenderer;
 
     private void Awake()
     {
-        originalsprite = GetComponent<Sprite>();
+       
+        spriteRenderer = GetComponent<SpriteRenderer>();
     }
     public void killLittleFiggle()
     {
-        originalsprite = deadLittleFiggle;
+        spriteRenderer.sprite = deadLittleFiggle;
     }
 }
