@@ -1,0 +1,2249 @@
+fileFormatVersion: 2
+guid: 1f139f4a6ae185447993ef7fa75c5443
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6849904973098522294
+    second: NotJamSciMono10.10_0
+  - first:
+      213: 949036725597830237
+    second: NotJamSciMono10.10_1
+  - first:
+      213: -3497528122028281552
+    second: NotJamSciMono10.10_2
+  - first:
+      213: 7476973056472325463
+    second: NotJamSciMono10.10_3
+  - first:
+      213: -6019281739962567114
+    second: NotJamSciMono10.10_4
+  - first:
+      213: -8507870155972371194
+    second: NotJamSciMono10.10_5
+  - first:
+      213: -7926882648701170512
+    second: NotJamSciMono10.10_6
+  - first:
+      213: 2362364295637268179
+    second: NotJamSciMono10.10_7
+  - first:
+      213: 6034717556449410543
+    second: NotJamSciMono10.10_8
+  - first:
+      213: 9148702181709603374
+    second: NotJamSciMono10.10_9
+  - first:
+      213: -1070158638954447361
+    second: NotJamSciMono10.10_10
+  - first:
+      213: -5777710017884630974
+    second: NotJamSciMono10.10_11
+  - first:
+      213: -2817314627182028127
+    second: NotJamSciMono10.10_12
+  - first:
+      213: -7743602281148449523
+    second: NotJamSciMono10.10_13
+  - first:
+      213: 5690314034161137624
+    second: NotJamSciMono10.10_14
+  - first:
+      213: 4842725775499279216
+    second: NotJamSciMono10.10_15
+  - first:
+      213: -5923134241556471671
+    second: NotJamSciMono10.10_16
+  - first:
+      213: -7088975752664203258
+    second: NotJamSciMono10.10_17
+  - first:
+      213: 3015167250160431322
+    second: NotJamSciMono10.10_18
+  - first:
+      213: 965716310913581671
+    second: NotJamSciMono10.10_19
+  - first:
+      213: 9140083482595944972
+    second: NotJamSciMono10.10_20
+  - first:
+      213: 5698813107935395605
+    second: NotJamSciMono10.10_21
+  - first:
+      213: 5059418907669520382
+    second: NotJamSciMono10.10_22
+  - first:
+      213: -5472086405244897775
+    second: NotJamSciMono10.10_23
+  - first:
+      213: -6832636745962922524
+    second: NotJamSciMono10.10_24
+  - first:
+      213: -702945709354850575
+    second: NotJamSciMono10.10_25
+  - first:
+      213: -4011531627011190046
+    second: NotJamSciMono10.10_26
+  - first:
+      213: 8183844396951275559
+    second: NotJamSciMono10.10_27
+  - first:
+      213: -343930703786322360
+    second: NotJamSciMono10.10_28
+  - first:
+      213: 29796311579507141
+    second: NotJamSciMono10.10_29
+  - first:
+      213: 4510729183067416219
+    second: NotJamSciMono10.10_30
+  - first:
+      213: -4807348451345232460
+    second: NotJamSciMono10.10_31
+  - first:
+      213: 7153678035947161752
+    second: NotJamSciMono10.10_32
+  - first:
+      213: 632108218721249331
+    second: NotJamSciMono10.10_33
+  - first:
+      213: 3998804498716195497
+    second: NotJamSciMono10.10_34
+  - first:
+      213: -1087810170005576298
+    second: NotJamSciMono10.10_35
+  - first:
+      213: 423156332699202411
+    second: NotJamSciMono10.10_36
+  - first:
+      213: 8540952587011638845
+    second: NotJamSciMono10.10_37
+  - first:
+      213: 8322368507310092182
+    second: NotJamSciMono10.10_38
+  - first:
+      213: -7686226240600940497
+    second: NotJamSciMono10.10_39
+  - first:
+      213: -1036880851034121287
+    second: NotJamSciMono10.10_40
+  - first:
+      213: -2202613753597758035
+    second: NotJamSciMono10.10_41
+  - first:
+      213: 9062969765955244395
+    second: NotJamSciMono10.10_42
+  - first:
+      213: 1590888753658059713
+    second: NotJamSciMono10.10_43
+  - first:
+      213: 2619354481865592533
+    second: NotJamSciMono10.10_44
+  - first:
+      213: 7526946468103178175
+    second: NotJamSciMono10.10_45
+  - first:
+      213: -6062214128309386188
+    second: NotJamSciMono10.10_46
+  - first:
+      213: 2312433056420410568
+    second: NotJamSciMono10.10_47
+  - first:
+      213: -397894854120135601
+    second: NotJamSciMono10.10_48
+  - first:
+      213: -4819259868686169431
+    second: NotJamSciMono10.10_49
+  - first:
+      213: 9215925671616113477
+    second: NotJamSciMono10.10_50
+  - first:
+      213: -3424532764198744187
+    second: NotJamSciMono10.10_51
+  - first:
+      213: 3304784819564724343
+    second: NotJamSciMono10.10_52
+  - first:
+      213: -1951300093791757962
+    second: NotJamSciMono10.10_53
+  - first:
+      213: 4095412242728207796
+    second: NotJamSciMono10.10_54
+  - first:
+      213: -1232207104753083199
+    second: NotJamSciMono10.10_55
+  - first:
+      213: -7318786817269203996
+    second: NotJamSciMono10.10_56
+  - first:
+      213: 927198203530785788
+    second: NotJamSciMono10.10_57
+  - first:
+      213: -2371102634745980773
+    second: NotJamSciMono10.10_58
+  - first:
+      213: -8075744333899169061
+    second: NotJamSciMono10.10_59
+  - first:
+      213: -7958059890505406970
+    second: NotJamSciMono10.10_60
+  - first:
+      213: 2847963814322173839
+    second: NotJamSciMono10.10_61
+  - first:
+      213: 5209750449685711948
+    second: NotJamSciMono10.10_62
+  - first:
+      213: 7123855194409027990
+    second: NotJamSciMono10.10_63
+  - first:
+      213: 3800790765122721013
+    second: NotJamSciMono10.10_64
+  - first:
+      213: -8661650884684869517
+    second: NotJamSciMono10.10_65
+  - first:
+      213: 4417074417247683929
+    second: NotJamSciMono10.10_66
+  - first:
+      213: -4994668981832679189
+    second: NotJamSciMono10.10_67
+  - first:
+      213: -1680561597275810812
+    second: NotJamSciMono10.10_68
+  - first:
+      213: 6427890437923843513
+    second: NotJamSciMono10.10_69
+  - first:
+      213: -3039582198735763018
+    second: NotJamSciMono10.10_70
+  - first:
+      213: 6716592378896007390
+    second: NotJamSciMono10.10_71
+  - first:
+      213: -952023174266367051
+    second: NotJamSciMono10.10_72
+  - first:
+      213: -2955019867276303207
+    second: NotJamSciMono10.10_73
+  - first:
+      213: 7461525024747603700
+    second: NotJamSciMono10.10_74
+  - first:
+      213: 5681841515547377421
+    second: NotJamSciMono10.10_75
+  - first:
+      213: 8242329285665811089
+    second: NotJamSciMono10.10_76
+  - first:
+      213: -4230507764157011947
+    second: NotJamSciMono10.10_77
+  - first:
+      213: 5306948831159090440
+    second: NotJamSciMono10.10_78
+  - first:
+      213: -4186737743018028125
+    second: NotJamSciMono10.10_79
+  - first:
+      213: -2927642276963907912
+    second: NotJamSciMono10.10_80
+  - first:
+      213: 6728306367968665864
+    second: NotJamSciMono10.10_81
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 119
+        width: 22
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b618bad740cf0f50800000000000000
+      internalID: 6849904973098522294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_1
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 109
+        width: 8
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5cfe0cafd7ab2d00800000000000000
+      internalID: 949036725597830237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_2
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 119
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 031b09624b8467fc0800000000000000
+      internalID: -3497528122028281552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_3
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 109
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75d1332516b83c760800000000000000
+      internalID: 7476973056472325463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_4
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 109
+        width: 8
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63639862627377ca0800000000000000
+      internalID: -6019281739962567114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_5
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 109
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60d9e167b29fde980800000000000000
+      internalID: -8507870155972371194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_6
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 109
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bc85fbba3e0ef190800000000000000
+      internalID: -7926882648701170512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_7
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 109
+        width: 8
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d6768f7fcdc8c020800000000000000
+      internalID: 2362364295637268179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_8
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 109
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fedfaffe4af9fb350800000000000000
+      internalID: 6034717556449410543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_9
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 119
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2264a09928b6fe70800000000000000
+      internalID: 9148702181709603374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_10
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 109
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffdfdc743680621f0800000000000000
+      internalID: -1070158638954447361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 99
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24055c0b95371dfa0800000000000000
+      internalID: -5777710017884630974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_12
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 99
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aa9d4af543e6e8d0800000000000000
+      internalID: -2817314627182028127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_13
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 103
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0dfd3ea0c2398490800000000000000
+      internalID: -7743602281148449523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_14
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 89
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d7389a277e08fe40800000000000000
+      internalID: 5690314034161137624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_15
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 99
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07b33495f61d43340800000000000000
+      internalID: 4842725775499279216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_16
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 99
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 980e2171acccccda0800000000000000
+      internalID: -5923134241556471671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_17
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 99
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 600c719ac16ee9d90800000000000000
+      internalID: -7088975752664203258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_18
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 89
+        width: 8
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad0343493a608d920800000000000000
+      internalID: 3015167250160431322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_19
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 99
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7620ec14ed9e66d00800000000000000
+      internalID: 965716310913581671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_20
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 99
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0aeb8d408918de70800000000000000
+      internalID: 9140083482595944972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_21
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 99
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51f34dbf350461f40800000000000000
+      internalID: 5698813107935395605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 89
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eff5989c0baa63640800000000000000
+      internalID: 5059418907669520382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_23
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 79
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1163223286e3f04b0800000000000000
+      internalID: -5472086405244897775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_24
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 89
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ed599594199d21a0800000000000000
+      internalID: -6832636745962922524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_25
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 79
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f6e4890a92ae36f0800000000000000
+      internalID: -702945709354850575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_26
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 89
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e2d0ce3d3d2458c0800000000000000
+      internalID: -4011531627011190046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_27
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 79
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7280a518e1bd29170800000000000000
+      internalID: 8183844396951275559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_28
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 79
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 846577dd8dc1a3bf0800000000000000
+      internalID: -343930703786322360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_29
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 89
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c93057669bd96000800000000000000
+      internalID: 29796311579507141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_30
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 74
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b96a8ba0b44599e30800000000000000
+      internalID: 4510729183067416219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_31
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 89
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bd0b0ecd0ed84db0800000000000000
+      internalID: -4807348451345232460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_32
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 79
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 898052a9548f64360800000000000000
+      internalID: 7153678035947161752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_33
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 79
+        width: 8
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3382c7c6313b5c800800000000000000
+      internalID: 632108218721249331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_34
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 89
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aa7638418b9e7730800000000000000
+      internalID: 3998804498716195497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_35
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 79
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 695a2c1f96257e0f0800000000000000
+      internalID: -1087810170005576298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_36
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 79
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b633efe417a5fd500800000000000000
+      internalID: 423156332699202411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_37
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 89
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d364840402f878670800000000000000
+      internalID: 8540952587011638845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_38
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 79
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69fad18401efe7370800000000000000
+      internalID: 8322368507310092182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_39
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 89
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f20e1b125f9055590800000000000000
+      internalID: -7686226240600940497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_40
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 79
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bbd4bf0c524c91f0800000000000000
+      internalID: -1036880851034121287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_41
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 89
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da57a67067ebe61e0800000000000000
+      internalID: -2202613753597758035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_42
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 77
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b611ed50cf226cd70800000000000000
+      internalID: 9062969765955244395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_43
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 69
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cbd3fe74e8f31610800000000000000
+      internalID: 1590888753658059713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_44
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 59
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5de0d68f501d95420800000000000000
+      internalID: 2619354481865592533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_45
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 67
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb7cbaaeee5157860800000000000000
+      internalID: 7526946468103178175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_46
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 59
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 434c3c98e50bedba0800000000000000
+      internalID: -6062214128309386188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_47
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 69
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c43fceec99671020800000000000000
+      internalID: 2312433056420410568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_48
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 69
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f44a6320db46a7af0800000000000000
+      internalID: -397894854120135601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_49
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 69
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aa4aa6deac8e1db0800000000000000
+      internalID: -4819259868686169431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_50
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 69
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54be41df19b85ef70800000000000000
+      internalID: 9215925671616113477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_51
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 69
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f4f3c489d9970d0800000000000000
+      internalID: -3424532764198744187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_52
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 69
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 770424da844fcdd20800000000000000
+      internalID: 3304784819564724343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_53
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 67
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6791b5337e69be4e0800000000000000
+      internalID: -1951300093791757962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_54
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 39
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b5c9908cb3d5d830800000000000000
+      internalID: 4095412242728207796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_55
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 59
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ccda7faa2256eee0800000000000000
+      internalID: -1232207104753083199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_56
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 57
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eb7bd19a227e6a90800000000000000
+      internalID: -7318786817269203996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_57
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 59
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf335d58ad11edc00800000000000000
+      internalID: 927198203530785788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_58
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 59
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9819f167b6281fd0800000000000000
+      internalID: -2371102634745980773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_59
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 59
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd20111c0513def80800000000000000
+      internalID: -8075744333899169061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_60
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 45
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 606242571ba4f8190800000000000000
+      internalID: -7958059890505406970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_61
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 59
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f87f6ddfffff58720800000000000000
+      internalID: 2847963814322173839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_62
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 47
+        width: 8
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4cc2f97e60cc4840800000000000000
+      internalID: 5209750449685711948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_63
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 57
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69942163e840dd260800000000000000
+      internalID: 7123855194409027990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_64
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 47
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f499bc301f1fb430800000000000000
+      internalID: 3800790765122721013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_65
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 59
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37019e96962abc780800000000000000
+      internalID: -8661650884684869517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_66
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 59
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9558382a7c99c4d30800000000000000
+      internalID: 4417074417247683929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_67
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 49
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be0833f160f5faab0800000000000000
+      internalID: -4994668981832679189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_68
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 29
+        width: 8
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 404563b91227da8e0800000000000000
+      internalID: -1680561597275810812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_69
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 49
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bda49ffb44743950800000000000000
+      internalID: 6427890437923843513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_70
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 39
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b901ca381c31d5d0800000000000000
+      internalID: -3039582198735763018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_71
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 49
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed0413dbe21263d50800000000000000
+      internalID: 6716592378896007390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_72
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 49
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b3d9ef87fbb9c2f0800000000000000
+      internalID: -952023174266367051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_73
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 37
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99426ca4619adf6d0800000000000000
+      internalID: -2955019867276303207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_74
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 43
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f6c4c62a79ac8760800000000000000
+      internalID: 7461525024747603700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_75
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 49
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0fb44431c4f9de40800000000000000
+      internalID: 5681841515547377421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_76
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 39
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19ae8e9c0d2a26270800000000000000
+      internalID: 8242329285665811089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_77
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 39
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 518a3e94a973a45c0800000000000000
+      internalID: -4230507764157011947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_78
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 40
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80d796238d116a940800000000000000
+      internalID: 5306948831159090440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_79
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 37
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a390bb7438b5e5c0800000000000000
+      internalID: -4186737743018028125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_80
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 30
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b686244cdcee57d0800000000000000
+      internalID: -2927642276963907912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NotJamSciMono10.10_81
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 17
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80165ca5efebf5d50800000000000000
+      internalID: 6728306367968665864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      NotJamSciMono10.10_0: 6849904973098522294
+      NotJamSciMono10.10_1: 949036725597830237
+      NotJamSciMono10.10_10: -1070158638954447361
+      NotJamSciMono10.10_11: -5777710017884630974
+      NotJamSciMono10.10_12: -2817314627182028127
+      NotJamSciMono10.10_13: -7743602281148449523
+      NotJamSciMono10.10_14: 5690314034161137624
+      NotJamSciMono10.10_15: 4842725775499279216
+      NotJamSciMono10.10_16: -5923134241556471671
+      NotJamSciMono10.10_17: -7088975752664203258
+      NotJamSciMono10.10_18: 3015167250160431322
+      NotJamSciMono10.10_19: 965716310913581671
+      NotJamSciMono10.10_2: -3497528122028281552
+      NotJamSciMono10.10_20: 9140083482595944972
+      NotJamSciMono10.10_21: 5698813107935395605
+      NotJamSciMono10.10_22: 5059418907669520382
+      NotJamSciMono10.10_23: -5472086405244897775
+      NotJamSciMono10.10_24: -6832636745962922524
+      NotJamSciMono10.10_25: -702945709354850575
+      NotJamSciMono10.10_26: -4011531627011190046
+      NotJamSciMono10.10_27: 8183844396951275559
+      NotJamSciMono10.10_28: -343930703786322360
+      NotJamSciMono10.10_29: 29796311579507141
+      NotJamSciMono10.10_3: 7476973056472325463
+      NotJamSciMono10.10_30: 4510729183067416219
+      NotJamSciMono10.10_31: -4807348451345232460
+      NotJamSciMono10.10_32: 7153678035947161752
+      NotJamSciMono10.10_33: 632108218721249331
+      NotJamSciMono10.10_34: 3998804498716195497
+      NotJamSciMono10.10_35: -1087810170005576298
+      NotJamSciMono10.10_36: 423156332699202411
+      NotJamSciMono10.10_37: 8540952587011638845
+      NotJamSciMono10.10_38: 8322368507310092182
+      NotJamSciMono10.10_39: -7686226240600940497
+      NotJamSciMono10.10_4: -6019281739962567114
+      NotJamSciMono10.10_40: -1036880851034121287
+      NotJamSciMono10.10_41: -2202613753597758035
+      NotJamSciMono10.10_42: 9062969765955244395
+      NotJamSciMono10.10_43: 1590888753658059713
+      NotJamSciMono10.10_44: 2619354481865592533
+      NotJamSciMono10.10_45: 7526946468103178175
+      NotJamSciMono10.10_46: -6062214128309386188
+      NotJamSciMono10.10_47: 2312433056420410568
+      NotJamSciMono10.10_48: -397894854120135601
+      NotJamSciMono10.10_49: -4819259868686169431
+      NotJamSciMono10.10_5: -8507870155972371194
+      NotJamSciMono10.10_50: 9215925671616113477
+      NotJamSciMono10.10_51: -3424532764198744187
+      NotJamSciMono10.10_52: 3304784819564724343
+      NotJamSciMono10.10_53: -1951300093791757962
+      NotJamSciMono10.10_54: 4095412242728207796
+      NotJamSciMono10.10_55: -1232207104753083199
+      NotJamSciMono10.10_56: -7318786817269203996
+      NotJamSciMono10.10_57: 927198203530785788
+      NotJamSciMono10.10_58: -2371102634745980773
+      NotJamSciMono10.10_59: -8075744333899169061
+      NotJamSciMono10.10_6: -7926882648701170512
+      NotJamSciMono10.10_60: -7958059890505406970
+      NotJamSciMono10.10_61: 2847963814322173839
+      NotJamSciMono10.10_62: 5209750449685711948
+      NotJamSciMono10.10_63: 7123855194409027990
+      NotJamSciMono10.10_64: 3800790765122721013
+      NotJamSciMono10.10_65: -8661650884684869517
+      NotJamSciMono10.10_66: 4417074417247683929
+      NotJamSciMono10.10_67: -4994668981832679189
+      NotJamSciMono10.10_68: -1680561597275810812
+      NotJamSciMono10.10_69: 6427890437923843513
+      NotJamSciMono10.10_7: 2362364295637268179
+      NotJamSciMono10.10_70: -3039582198735763018
+      NotJamSciMono10.10_71: 6716592378896007390
+      NotJamSciMono10.10_72: -952023174266367051
+      NotJamSciMono10.10_73: -2955019867276303207
+      NotJamSciMono10.10_74: 7461525024747603700
+      NotJamSciMono10.10_75: 5681841515547377421
+      NotJamSciMono10.10_76: 8242329285665811089
+      NotJamSciMono10.10_77: -4230507764157011947
+      NotJamSciMono10.10_78: 5306948831159090440
+      NotJamSciMono10.10_79: -4186737743018028125
+      NotJamSciMono10.10_8: 6034717556449410543
+      NotJamSciMono10.10_80: -2927642276963907912
+      NotJamSciMono10.10_81: 6728306367968665864
+      NotJamSciMono10.10_9: 9148702181709603374
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
